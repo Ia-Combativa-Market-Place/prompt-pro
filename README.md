@@ -38,7 +38,7 @@ O que o rascunho deixou em aberto vira `Dúvida:`; o mod não inventa requisito 
 Num terminal, com o Claude Code:
 
 ```bash
-claude plugin marketplace add sbroggioadv/prompt-pro
+claude plugin marketplace add Ia-Combativa-Market-Place/prompt-pro
 claude plugin install prompt-pro@prompt-pro
 ```
 
